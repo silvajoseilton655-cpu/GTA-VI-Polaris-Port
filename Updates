@@ -1,3 +1,41 @@
 O suporte experimental para AMD Radeon já está disponível. Esta versão também adiciona salvamento em segundo plano, campo de visão em primeira pessoa ajustável, uma página de Mods e controles de teclado para pressão parcial do gatilho. Ela corrige artefatos de sombras com traçado de raios, reflexos listrados com Ultra GI e uso excessivo de memória do compilador de shaders em placas da série RTX 50.
 
 Mantenha o cache de shaders durante a atualização. As traduções de shaders são recompiladas apenas uma vez. Pipelines de drivers compatíveis ainda podem ser reutilizados. Escolha "Completo" para realizar a maior parte do trabalho antecipadamente, "Equilibrado" para shaders de computação e shaders gráficos usados ​​anteriormente, ou "Rápido" para somente tradução. O inicializador mantém os resultados da preparação visíveis.
+## POLARIS PROJECT — Technical Development & Credits
+
+### Graphics API & Rendering
+- DirectX 12 — Graphics API compatibility and rendering pipeline investigation.
+- Vulkan — Graphics API research and potential rendering optimization.
+- DXGI — Graphics device and resource management.
+- HLSL — Shader analysis and graphics pipeline research.
+- GPU Rendering Pipeline — Rendering performance investigation.
+
+### GPU Optimization — AMD Radeon RX 580
+- AMD Polaris Architecture — Hardware-specific optimization research.
+- 8GB GDDR5 VRAM — Video memory usage analysis and management.
+- GPU Memory Management — VRAM allocation and resource optimization.
+- Texture Streaming — Texture loading and memory consumption investigation.
+- Shader Compilation — Shader performance and compilation analysis.
+- GPU Utilization — Graphics workload monitoring and optimization.
+
+### Upscaling & Performance
+- AMD FidelityFX Super Resolution (FSR) — Upscaling research and implementation.
+- FSR 2.x — Image reconstruction and performance testing.
+- Resolution Scaling — Internal rendering resolution optimization.
+- Frame Time Analysis — Frame pacing and rendering stability.
+- FPS Optimization — Performance testing targeting 30–40 FPS.
+
+### Stability & Compatibility
+- GPU Device Removed — Investigation of graphics device failures.
+- Driver Compatibility — AMD Radeon driver testing.
+- VRAM Overflow — Memory pressure and allocation analysis.
+- Crash Diagnostics — Rendering failure investigation.
+- Resource Management — GPU resource allocation and cleanup.
+
+### Contributors
+- LMScenova — Main developer and project implementation.
+- Claude (Anthropic) — AI-assisted technical research, code analysis, debugging support and optimization suggestions.
+
+POLARIS PROJECT — Pushing AMD Polaris Hardware Beyond Its Expected Limits.
+
+Independent experimental community project. Not affiliated with Rockstar Games or Take-Two Interactive.
